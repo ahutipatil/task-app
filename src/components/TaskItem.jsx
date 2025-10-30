@@ -1,28 +1,25 @@
-// src/components/TaskItem.jsx
 import React, { useState, useContext } from "react";
 import { TaskContext } from "../../src/contexts/TaskContext"; 
 
 const TaskItem = ({ task }) => {
   const { deleteTask, toggleComplete, editTask } = useContext(TaskContext);
-  // if your context uses updateTask instead of editTask, change editTask => updateTask above
+  
 
   const [isEditing, setIsEditing] = useState(false);
   const [newTitle, setNewTitle] = useState(task.title);
   const [newDescription, setNewDescription] = useState(task.description);
 
   const handleUpdate = () => {
-    // basic validation
+    
     if (!newTitle.trim()) {
       alert("Title cannot be empty");
       return;
     }
 
-    // call the context function that actually exists (editTask here)
+   
     editTask(task.id, newTitle.trim(), newDescription.trim());
 
-    // debug - comment out after verifying
-    // console.log("Saved:", task.id, newTitle, newDescription);
-
+   
     setIsEditing(false);
   };
 
@@ -45,14 +42,14 @@ const TaskItem = ({ task }) => {
             placeholder="Description"
           />
           <div className="task-actions">
-            {/* type="button" prevents accidental form submit */}
+           
             <button type="button" onClick={handleUpdate} className="save-btn">
               Save
             </button>
             <button
               type="button"
               onClick={() => {
-                // revert local edits and close editor
+                
                 setNewTitle(task.title);
                 setNewDescription(task.description);
                 setIsEditing(false);
