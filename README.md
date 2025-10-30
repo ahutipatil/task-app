@@ -2,11 +2,9 @@
 
 A clean and simple Todo App built using **React** that allows users to create, manage, and organize tasks efficiently.
 
----
+## Features
 
-#Features
-
-###  Core Features
+## Core Features
 - Add, edit, and delete tasks  
 - Create folders to group similar tasks  
 - Rearrange tasks (Drag & Drop)  
@@ -15,21 +13,20 @@ A clean and simple Todo App built using **React** that allows users to create, m
 - Shared state — tasks accessible across browser tabs  
 
 
-### 🌟 Bonus Features
+## Bonus Features
 - Create folders to organize tasks  
 - Clean, modern UI with intuitive design  
 
----
 
-## ⚙️ Tech Stack
+## Tech Stack
 - **React (with Hooks & Context API)**  
 - **localStorage** for persistence  
 - **HTML / CSS / JavaScript 
 
----
 
-## 🧠 Setup Instructions
+## Setup Instructions
 
 1. Clone this repository  
    ```bash
-   git clone https://github.com/<your-username>/<your-repo-name>.git
+  git clone https://github.com/ahutipatil/task-app.git
+
