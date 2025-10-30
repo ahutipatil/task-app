@@ -1,16 +1,35 @@
-# React + Vite
+# React Todo App
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+A clean and simple Todo App built using **React** that allows users to create, manage, and organize tasks efficiently.
 
-Currently, two official plugins are available:
+---
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) (or [oxc](https://oxc.rs) when used in [rolldown-vite](https://vite.dev/guide/rolldown)) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+#Features
 
-## React Compiler
+###  Core Features
+- Add, edit, and delete tasks  
+- Create folders to group similar tasks  
+- Rearrange tasks (Drag & Drop)  
+- Persistent storage using `localStorage`  
+- Tasks remain even after page refresh  
+- Shared state — tasks accessible across browser tabs  
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
 
-## Expanding the ESLint configuration
+### 🌟 Bonus Features
+- Create folders to organize tasks  
+- Clean, modern UI with intuitive design  
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+---
+
+## ⚙️ Tech Stack
+- **React (with Hooks & Context API)**  
+- **localStorage** for persistence  
+- **HTML / CSS / JavaScript 
+
+---
+
+## 🧠 Setup Instructions
+
+1. Clone this repository  
+   ```bash
+   git clone https://github.com/<your-username>/<your-repo-name>.git
