@@ -6,7 +6,7 @@ import { DragDropContext, Droppable, Draggable } from "@hello-pangea/dnd";
 const TaskList = () => {
   const { tasks, setTasks } = useContext(TaskContext);
 
-  // Function to reorder tasks when dragged
+  
   const handleOnDragEnd = (result) => {
     if (!result.destination) return;
 
